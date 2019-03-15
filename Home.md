@@ -1,1 +1,3 @@
-Welcome to the SignIt wiki!
+So this is the SignIt wiki...
+
+Lets begin!
