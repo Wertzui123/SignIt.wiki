@@ -1,1 +1,1 @@
-Here you learn how to use the commands
+Here you learn how to use SignIt
