@@ -1,1 +1,1 @@
-Here you learn how to use SignIt
+A description about all commands registered by SignIt.
