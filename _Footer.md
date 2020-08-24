@@ -1,1 +1,1 @@
-A description about all commands registered by SignIt.
+A description about how to use SignIt.
